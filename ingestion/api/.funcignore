@@ -1,0 +1,33 @@
+# Local database files — database lives on Azure Files
+*.db
+*.sqlite
+*.sqlite3
+
+# Python virtual environments and cache
+myvenv/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Local configuration and secrets
+local.settings.json
+.env
+.env.*
+!.env.example
+prod-api-key.txt
+
+# Git and editor files
+.git/
+.vscode/
+.idea/
+
+# Local test and generated files
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local Azurite emulator data — never deploy
+__blobstorage__/
+__queuestorage__/
+.azurite/

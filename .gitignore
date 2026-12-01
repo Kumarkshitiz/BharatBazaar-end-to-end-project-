@@ -1,0 +1,64 @@
+# ==============================
+# Secrets and local configuration
+# ==============================
+.env
+.env.*
+!.env.example
+local.settings.json
+prod-api-key.txt
+
+# ==============================
+# Databases and generated data
+# ==============================
+*.db
+*.sqlite
+*.sqlite3
+
+# Generated Parquet exports
+parquet_export/
+*.parquet
+
+# ==============================
+# Python environments
+# ==============================
+.venv/
+venv/
+env/
+ENV/
+
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ==============================
+# Testing and coverage
+# ==============================
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# ==============================
+# IDE and editor files
+# ==============================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ==============================
+# Operating system files
+# ==============================
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ==============================
+# Azurite local emulator data
+# ==============================
+__azurite_db_*.json
+__blobstorage__/
+__queuestorage__/
+.azurite/
+
